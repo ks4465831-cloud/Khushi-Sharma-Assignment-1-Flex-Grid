@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 1 flex+grid</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f6f2;
+            margin: 0;
+            padding: 40px 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .price {
+            float: right;
+            font-weight: bold;
+            color: #c49b3f;
+        }
+
+        .card p {
+            margin-top: 15px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #6c6c6c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Cappuccino <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Americano <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Espresso <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Macchiato <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mocha <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Coffee Latte <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Piccolo Latte <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ristretto <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Affogato <span class="price">$49</span></h3>
+            <p>Usage of the Internet is becoming more common due to rapid advance.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+    
